@@ -1,0 +1,32 @@
+{
+  "policies": [
+    {
+      "event": "clipboard",
+      "target": "password",
+      "action": "alert",
+      "severity": "High",
+      "description": "Sensitive data copied to clipboard"
+    },
+    {
+      "event": "usb_copy",
+      "target": ".env",
+      "action": "block",
+      "severity": "Critical",
+      "description": "Attempted to copy env file to USB"
+    },
+    {
+      "event": "email_send",
+      "target": "confidential",
+      "action": "alert",
+      "severity": "Medium",
+      "description": "Email contains confidential terms"
+    },
+    {
+      "event": "network_upload",
+      "target": "Credit Card",
+      "action": "alert",
+      "severity": "High",
+      "description": "Sensitive Credit Card detected in network upload"
+    }
+  ]
+}

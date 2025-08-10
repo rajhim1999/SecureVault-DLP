@@ -1,0 +1,10 @@
+watchdog
+psutil
+pyperclip
+pyshark
+scikit-learn
+twilio
+flask
+pycryptodome
+joblib
+fpdf
